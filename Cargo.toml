@@ -1,0 +1,12 @@
+[package]
+name = "g6mp-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "gta6-server"
+path = "src/main.rs"
+
+[dependencies]
+g6mp-protocol = { workspace = true }
